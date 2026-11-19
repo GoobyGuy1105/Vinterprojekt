@@ -1,0 +1,14 @@
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\bin\Debug\net10.0\LabyrintSpel.exe
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\bin\Debug\net10.0\LabyrintSpel.deps.json
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\bin\Debug\net10.0\LabyrintSpel.runtimeconfig.json
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\bin\Debug\net10.0\LabyrintSpel.dll
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\bin\Debug\net10.0\LabyrintSpel.pdb
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.AssemblyInfoInputs.cache
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.AssemblyInfo.cs
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.csproj.CoreCompileInputs.cache
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.dll
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\refint\LabyrintSpel.dll
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.pdb
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.genruntimeconfig.cache
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\ref\LabyrintSpel.dll
