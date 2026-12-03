@@ -12,3 +12,4 @@ C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\D
 C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.pdb
 C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.genruntimeconfig.cache
 C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\ref\LabyrintSpel.dll
+C:\Users\yusuf.uludag\Documents\Programmering 1\Vinterprojekt\LabyrintSpel\obj\Debug\net10.0\LabyrintSpel.sourcelink.json
