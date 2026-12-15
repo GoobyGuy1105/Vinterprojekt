@@ -21,27 +21,37 @@ END WHILE
 }
 */
 
-using System.Data;
-
 public class Spelare
 {
-
+      static void RitaMaze(char[,] map)
+    {
+        for (int row = 0; row < map.GetLength(0); row++)
+        {
+            for (int col = 0; col < map.GetLength(1); col++)
+            {
+                Console.Write(map[row, col]);
+            }
+            Console.WriteLine();
+        }
+    }
 static void Main()
     {
-        bool GameOn = true;
+        bool GameOn = false;
+        char[,] map = 
+        {
+            {'#', '#', '#', '#', '#', '#', '#'},
+            {'X', ' ', ' ',' ', ' ', ' ', ' ',},
+            {'#', '#', '#', '#', '#', '#', '#'},
+        };
+        RitaMaze(map);
+        int playerX = 1;
+        int playerY = 1;
         while (GameOn == true)
         {
             
         }
-
-    static void RitaMaze(char[,] map)
-    {
-        for (int i = 0; i < map.GetLength(0); i++)
-        {
-            
-        }
+        Console.ReadLine();
     }
-}
 }
 
 

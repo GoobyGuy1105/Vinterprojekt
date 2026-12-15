@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LabyrintSpel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bd0b371a58fed941255318256e4d074f898d366")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbcaf0b9cf263b694c9d8997ac7d41d047a33def")]
 [assembly: System.Reflection.AssemblyProductAttribute("LabyrintSpel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LabyrintSpel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
